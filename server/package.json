@@ -1,0 +1,28 @@
+{
+  "name": "todoprojectexpresssetup",
+  "version": "1.0.0",
+  "description": "steps for express setup",
+  "keywords": [
+    "git",
+    "github",
+    "express"
+  ],
+  "homepage": "https://github.com/akhiyadav8255/expresssetup4#readme",
+  "bugs": {
+    "url": "https://github.com/akhiyadav8255/expresssetup4/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/akhiyadav8255/expresssetup4.git"
+  },
+  "license": "ISC",
+  "author": "akshaya",
+  "main": "app.js",
+  "type":"module",
+  "scripts": {
+    "start":"node app.js"
+    },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
